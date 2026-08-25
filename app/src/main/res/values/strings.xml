@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">NIXOX</string>
+    <string name="tagline">Next-Gen Direct Messaging</string>
+    <string name="login_title">Welcome to NIXOX</string>
+    <string name="login_subtitle">Enter your username to begin chatting instantly</string>
+    <string name="search_hint">Search username (e.g. @alex, @maya)...</string>
+    <string name="type_message_hint">Type a message...</string>
+</resources>

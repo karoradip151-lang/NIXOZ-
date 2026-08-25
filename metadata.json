@@ -1,0 +1,6 @@
+{
+  "name": "NIXOX",
+  "description": "Next-gen messaging app featuring dynamic username search, direct chats, persistent auto-login, and animated NIXOX branding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
